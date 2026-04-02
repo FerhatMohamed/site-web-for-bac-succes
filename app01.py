@@ -11,7 +11,7 @@ st.set_page_config(page_title="مقترحات بكالوريا 2026", page_icon=
 # ==========================================
 # لكي يعمل الذكاء الاصطناعي فعلياً، يجب وضع مفتاح API الخاص بك هنا
 # يمكنك الحصول عليه مجاناً من: https://aistudio.google.com/
-API_KEY = "AIzaSyAM9qUzBSOe_NDBBozSSDz-ZI3nLByvGcI" 
+API_KEY = st.secrets["API_KEY"] 
 
 def get_ai_suggestions(stream, subject):
     if API_KEY == " ":
